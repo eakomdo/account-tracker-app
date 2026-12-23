@@ -28,8 +28,17 @@ public class App {
                 System.out.println("Enter the amount for day "+ (i + 1)+ ": ");
                 scanner.next();
             }
-        
+       
         dailyAmount[i] = scanner.nextDouble();
+
+        count = 0
+        for (int i = 0; dailyAmount.length; i++){
+            if (dailyAmount[i] >= 10){
+                count += count
+                System.out.println("The number of days you spent GHC "+ (i)+ " is "+ count)
+            }
+        }
+
         }
 
         double average = getAverage(dailyAmount);
