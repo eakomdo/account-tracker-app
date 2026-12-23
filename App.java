@@ -31,15 +31,17 @@ public class App {
        
         dailyAmount[i] = scanner.nextDouble();
 
-        count = 0
-        for (int i = 0; dailyAmount.length; i++){
-            if (dailyAmount[i] >= 10){
-                count += count
-                System.out.println("The number of days you spent GHC "+ (i)+ " is "+ count)
-            }
+        
         }
 
+        int count = 0;
+        for (int i = 0; i < dailyAmount.length; i++){
+            if (dailyAmount[i] >= 10){
+                count++;
+            }
+
         }
+        System.out.println("The number of days you spent GH₵10 or more is " + count);
 
         double average = getAverage(dailyAmount);
         System.out.println("Total average is " + average);
